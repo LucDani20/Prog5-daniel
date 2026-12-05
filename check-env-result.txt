@@ -1,0 +1,11 @@
+﻿PROG5 — vérification de l'environnement
+Date    : 2026-12-05 08:33
+Système : Windows 10.0.19045.0
+
+[OK] git 2.56.1.windows.1 (Luc Daniel <lucdanielrh01@gmail.com>)
+[OK] java 21.0.2, mvn 3.10.2
+[OK] node v24.17.0, npm 11.13.0
+[OK] php 8.4.28, composer 2.11.3, symfony
+[OK] docker 29.6.1, image postgres:17
+
+Environnement prêt pour PROG5
